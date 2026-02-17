@@ -32,5 +32,25 @@
   {
     "country": "Monaco",
     "year": 2007,
-    "theme": "25th Anniversary of Princess Grace's Death",
-    "common_issue": false_
+    "theme": "25th Anniversary of Princess Grace Death",
+    "common_issue": false
+  },
+  {
+    "country": "San Marino",
+    "year": 2004,
+    "theme": "Bartolomeo Borghesi",
+    "common_issue": false
+  },
+  {
+    "country": "Vatican City",
+    "year": 2005,
+    "theme": "20th World Youth Day",
+    "common_issue": false
+  },
+  {
+    "country": "Andorra",
+    "year": 2015,
+    "theme": "30th Anniversary of Voting Age at 18",
+    "common_issue": false
+  }
+]
