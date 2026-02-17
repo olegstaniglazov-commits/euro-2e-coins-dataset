@@ -1,0 +1,36 @@
+[
+  {
+    "country": "Estonia",
+    "year": 2012,
+    "theme": "10 Years of Euro Cash",
+    "common_issue": true
+  },
+  {
+    "country": "Germany",
+    "year": 2015,
+    "theme": "25th Anniversary of German Unity",
+    "common_issue": false
+  },
+  {
+    "country": "France",
+    "year": 2014,
+    "theme": "70 Years of D-Day Landings",
+    "common_issue": false
+  },
+  {
+    "country": "Italy",
+    "year": 2013,
+    "theme": "700th Anniversary of Giovanni Boccaccio",
+    "common_issue": false
+  },
+  {
+    "country": "Spain",
+    "year": 2010,
+    "theme": "Historic Centre of Córdoba",
+    "common_issue": false
+  },
+  {
+    "country": "Monaco",
+    "year": 2007,
+    "theme": "25th Anniversary of Princess Grace's Death",
+    "common_issue": false_
